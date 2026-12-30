@@ -878,6 +878,96 @@ ol ul li {
 }
 
 
+.sneeze-record {
+    width: 100%;
+    overflow-x: auto;
+    margin: 1.5em 0;
+}
+
+.sneeze-record table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    font-size: 0.95rem;
+}
+
+.sneeze-record th,
+.sneeze-record td {
+    padding: 12px 6px;
+    border: 1px solid #ddd;
+    text-align: center;
+    vertical-align: middle;
+    overflow-wrap: anywhere;
+}
+
+.sneeze-record thead th,
+.sneeze-record tbody th {
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+.sneeze-record th:first-child {
+    width: 16%;
+}
+
+/* 乾いたくしゃみ */
+.sneeze-record .dry {
+    background-color: #e7eff6;
+    color: #355b80;
+}
+
+/* 乾いた濁ったくしゃみ */
+.sneeze-record .muffled {
+    background-color: #fae8d5;
+    color: #99561d;
+}
+
+/* 観察記録なし */
+.sneeze-record .no-record {
+    color: #999;
+}
+
+/* 確認回数 */
+.sneeze-record .count {
+    display: block;
+    margin-top: 4px;
+    font-weight: bold;
+}
+
+/* 点鼻の有無 */
+.sneeze-record .medication {
+    display: block;
+    margin-top: 4px;
+    font-size: 0.85em;
+    color: #666;
+}
+
+/* 点鼻を実施した場合 */
+.sneeze-record .administered {
+    font-weight: bold;
+    color: #287545;
+}
+
+.sneeze-record .note {
+    margin-top: 8px;
+    font-size: 0.8rem;
+    color: #777;
+}
+
+/* スマートフォン対応 */
+@media screen and (max-width: 600px) {
+    .sneeze-record table {
+        font-size: 0.8rem;
+    }
+
+    .sneeze-record th,
+    .sneeze-record td {
+        padding: 10px 3px;
+    }
+}
+
+
+
 /* モーダル上のハンバーガメニュー非表示 */
 body.modal-open .menu-toggle {
   display: none !important;
